@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa de la Roca — A scroll-driven journey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stage" aria-hidden="true">
+    <video id="film" muted playsinline preload="auto" disablepictureinpicture>
+      <source src="house-video-scrub.mp4" type="video/mp4">
+    </video>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+  </div>
+
+  <header class="masthead">
+    <span class="brand">Casa de la Roca</span>
+    <span class="scroll-cue" id="scrollCue">scroll to enter ↓</span>
+  </header>
+
+  <main class="scenes">
+
+    <section class="scene align-left">
+      <div class="card" data-card>
+        <span class="kicker">Chapter I</span>
+        <h2>The Cliff House</h2>
+        <p>Carved from a single limestone outcrop on a quiet beach. The structure was not built — it was uncovered.</p>
+      </div>
+    </section>
+
+    <section class="scene align-right">
+      <div class="card" data-card>
+        <span class="kicker">Chapter II</span>
+        <h2>Threshold</h2>
+        <p>A wall of glass that slides into the rock. Sheer linen curtains breathe with the ocean.</p>
+      </div>
+    </section>
+
+    <section class="scene align-left">
+      <div class="card" data-card>
+        <span class="kicker">Chapter III</span>
+        <h2>The Kitchen</h2>
+        <p>A monolithic marble island, brass fittings, warm cedar above. Where mornings begin slowly.</p>
+      </div>
+    </section>
+
+    <section class="scene align-right">
+      <div class="card" data-card>
+        <span class="kicker">Chapter IV</span>
+        <h2>The Bedroom</h2>
+        <p>A low platform bed under a vaulted stone ceiling. Daylight pools across natural linen.</p>
+      </div>
+    </section>
+
+    <section class="scene align-left">
+      <div class="card" data-card>
+        <span class="kicker">Chapter V</span>
+        <h2>The Stone Bath</h2>
+        <p>A soaking tub hand-cut from the bedrock. Steam meets sea breeze, beneath a single skylight.</p>
+      </div>
+    </section>
+
+    <section class="scene align-center">
+      <div class="card card-finale" data-card>
+        <span class="kicker">Chapter VI</span>
+        <h2>The Horizon</h2>
+        <p>The cave opens to a quiet sea. Nothing else for a thousand miles.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="endcard">
+    <h3>Casa de la Roca</h3>
+    <p>A study in living between water and stone.</p>
+    <span class="meta">An imagined residence · 2026</span>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
